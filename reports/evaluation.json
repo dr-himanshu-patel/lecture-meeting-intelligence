@@ -1,0 +1,27 @@
+{
+  "meetings": 40,
+  "simulated_asr_error_rate": 0.08,
+  "measured_wer": 0.08,
+  "clean_transcript": {
+    "decision_precision": 1.0,
+    "decision_recall": 1.0,
+    "decision_f1": 1.0,
+    "action_precision": 1.0,
+    "action_recall": 1.0,
+    "action_f1": 1.0,
+    "owner_accuracy": 1.0,
+    "due_date_accuracy": 1.0,
+    "latency_ms_per_meeting": 0.103
+  },
+  "asr_noised_transcript": {
+    "decision_precision": 0.638,
+    "decision_recall": 0.492,
+    "decision_f1": 0.556,
+    "action_precision": 0.74,
+    "action_recall": 0.519,
+    "action_f1": 0.61,
+    "owner_accuracy": 1.0,
+    "due_date_accuracy": 0.833,
+    "latency_ms_per_meeting": 0.096
+  }
+}
